@@ -1,0 +1,11 @@
+@import "tailwindcss/tailwind.css";
+
+/* твои доп. утилиты */
+.container { max-width: 72rem; margin-inline: auto; padding-inline: 1rem; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 1rem; box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.btn { display: inline-flex; align-items: center; justify-content: center; border-radius: 1rem; padding: .5rem 1rem; font-weight: 500; }
+.btn-primary { background: #000; color: #fff; }
+.btn-primary:hover { background: #111; }
+.btn-ghost { border-radius: 9999px; padding: .5rem; }
+.input { height: 2.25rem; border: 1px solid #e5e7eb; border-radius: 9999px; padding: 0 .75rem; font-size: .875rem; }
+.input:focus { outline: none; box-shadow: 0 0 0 2px rgba(0,0,0,.2); }
